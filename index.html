@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -441,7 +441,7 @@ function applyTheme(t) {
   document.documentElement.classList.toggle('dark', t === 'dark');
   document.querySelectorAll('.theme-toggle').forEach(b => { b.textContent = t === 'dark' ? '☀️' : '🌙'; });
 }
-let state = { view:'landing', currentStep:0, answers:[], lang: (savedLang || 'en'), theme: detectTheme() };
+let state = { view:'landing', currentStep:0, answers:[], lang: (savedLang || 'bn'), theme: detectTheme() };
 applyTheme(state.theme);
 let q = QUESTIONS;
 let rankedItems = [];
